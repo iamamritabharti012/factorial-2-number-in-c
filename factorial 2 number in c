@@ -1,0 +1,14 @@
+#include<stdio.h>
+int main()
+{
+	int i,f,num;
+	printf("please enter the num:");
+	scanf("%d",&num);
+	f=1;
+	for(i=num; i>=1; i--)
+	{
+		f=f*i;
+	}
+	printf("the factorial of %dd is %d\n",num,f);
+	return 0;
+}
